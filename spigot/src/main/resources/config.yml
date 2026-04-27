@@ -1,0 +1,7 @@
+settings:
+  plugin-message-channel: "sopversiongate:notify"
+  message-placeholder-format: "%soplocales_%message_key%%"
+
+messages:
+  no-permission: "&cNo permission."
+  reloaded: "&aSopVersionGateSpigot reloaded."

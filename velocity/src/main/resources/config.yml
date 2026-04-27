@@ -1,0 +1,33 @@
+settings:
+  plugin-message-channel: "sopversiongate:notify"
+
+servers:
+  classic:
+    mode: range
+    min-version: "1.21"
+    message-key: "versiongate_classic"
+    display-name: "Classic"
+
+  prison:
+    mode: range
+    min-version: "1.12.2"
+    message-key: "versiongate_prison"
+    display-name: "Prison"
+
+  creative:
+    mode: range
+    min-version: "1.12.2"
+    message-key: "versiongate_creative"
+    display-name: "Creative"
+
+  pillars:
+    mode: range
+    min-version: "1.12.2"
+    message-key: "versiongate_pillars"
+    display-name: "Pillars"
+
+  anarhy:
+    mode: range
+    min-version: "1.16.5"
+    message-key: "versiongate_anarhy"
+    display-name: "Anarhy"
