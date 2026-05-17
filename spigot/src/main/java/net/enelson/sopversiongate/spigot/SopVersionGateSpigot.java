@@ -88,10 +88,8 @@ public final class SopVersionGateSpigot extends JavaPlugin implements PluginMess
 
     private String buildLocalizedMessage(Player player, NotifyPayload payload) {
         String raw = this.messagePlaceholderFormat.replace("%message_key%", payload.getMessageKey());
-        String resolved = resolvePlaceholders(player, raw);
-        resolved = applyPayloadReplacements(resolved, payload);
+        String resolved = applyPayloadReplacements(raw, payload);
         resolved = resolvePlaceholders(player, resolved);
-        resolved = applyPayloadReplacements(resolved, payload);
         return color(resolved);
     }
 
